@@ -442,9 +442,9 @@
     "status": "unapproved",
     "repo": "https://github.com/OLi51/ballsdex-aichat",
     "branch": "main",
-    "install_url": "git+https://github.com/OLi51/ballsdex-aichat@1.9.0",
+    "install_url": "git+https://github.com/OLi51/ballsdex-aichat@2.1.0",
     "name": "aichat",
-    "version": "1.9.0",
+    "version": "2.1.0",
     "description": "A Gemini-powered AI chat companion for Ballsdex \u2014 mention or DM the bot to talk, with live access to the player's collection.",
     "license": "MIT",
     "authors": [
