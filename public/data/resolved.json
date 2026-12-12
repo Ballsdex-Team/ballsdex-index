@@ -159,7 +159,7 @@
       "Issues": "https://github.com/cewlgruyere/V2-Completion/issues"
     },
     "dependencies": [],
-    "stars": 1
+    "stars": 0
   },
   {
     "status": "unapproved",
@@ -313,7 +313,7 @@
       "Issues": "https://github.com/Mitoooooooopo/Crafting-package-BD/issues"
     },
     "dependencies": [],
-    "stars": 1
+    "stars": 2
   },
   {
     "status": "unapproved",
@@ -442,9 +442,9 @@
     "status": "unapproved",
     "repo": "https://github.com/OLi51/ballsdex-aichat",
     "branch": "main",
-    "install_url": "git+https://github.com/OLi51/ballsdex-aichat@1.5.0",
-    "name": "ballsdex-aichat",
-    "version": "1.5.0",
+    "install_url": "git+https://github.com/OLi51/ballsdex-aichat@2.1.0",
+    "name": "aichat",
+    "version": "2.1.0",
     "description": "A Gemini-powered AI chat companion for Ballsdex \u2014 mention or DM the bot to talk, with live access to the player's collection.",
     "license": "MIT",
     "authors": [
@@ -456,7 +456,7 @@
       "Homepage": "https://github.com/OLi51/ballsdex-aichat"
     },
     "dependencies": [
-      "google-genai>=1.0.0"
+      "google-genai>=3.2.0"
     ],
     "stars": 1,
     "tags": [
@@ -500,9 +500,9 @@
     "status": "unapproved",
     "repo": "https://github.com/Caylies/Crates",
     "branch": "main",
-    "install_url": "git+https://github.com/Caylies/Crates@0.2.0",
+    "install_url": "git+https://github.com/Caylies/Crates@0.3.0",
     "name": "crates",
-    "version": "0.2.0",
+    "version": "0.3.0",
     "description": "A Ballsdex package for crates, also referred to as packs.",
     "license": "MIT",
     "authors": [
@@ -520,7 +520,7 @@
     "dependencies": [
       "query-builder-widget"
     ],
-    "stars": 0,
+    "stars": 2,
     "tags": [
       "packs",
       "fun",
@@ -531,9 +531,9 @@
     "status": "unapproved",
     "repo": "https://github.com/seiftheman/ballsdex-role-reward",
     "branch": "main",
-    "install_url": "git+https://github.com/seiftheman/ballsdex-role-reward@v1.1.0",
+    "install_url": "git+https://github.com/seiftheman/ballsdex-role-reward@v1.3.0",
     "name": "ballsdex-role-reward",
-    "version": "1.1.0",
+    "version": "1.3.0",
     "description": "Role reward based on completion progression.",
     "license": "",
     "authors": [
@@ -568,5 +568,55 @@
     },
     "dependencies": [],
     "stars": 1
+  },
+  {
+    "status": "unapproved",
+    "repo": "https://github.com/hiboman/BallsDex-Suggestions-Pack",
+    "branch": "master",
+    "install_url": "git+https://github.com/hiboman/BallsDex-Suggestions-Pack@0.0.1",
+    "name": "suggestions",
+    "version": "0.0.1",
+    "description": "Suggestions package for BallsDex",
+    "license": "MIT",
+    "authors": [
+      {
+        "name": "hiboman",
+        "email": "hiboman@proton.me"
+      }
+    ],
+    "urls": {
+      "Repository": "https://github.com/hiboman/BallsDex-Suggestions-Pack",
+      "Documentation": "https://github.com/hiboman/BallsDex-Suggestions-Pack#readme",
+      "Issues": "https://github.com/hiboman/BallsDex-Suggestions-Pack/issues"
+    },
+    "dependencies": [],
+    "stars": 0
+  },
+  {
+    "status": "unapproved",
+    "repo": "https://github.com/Caylies/Plugin",
+    "branch": "main",
+    "install_url": "git+https://github.com/Caylies/Plugin@0.1.0b4",
+    "name": "plugin",
+    "version": "0.1.0b4",
+    "description": "A Ballsdex package framework for providing extra capabilities to other packages.",
+    "license": "MIT",
+    "authors": [
+      {
+        "name": "Cayla",
+        "email": "official.dotzz@gmail.com"
+      }
+    ],
+    "urls": {
+      "Homepage": "https://caylies.github.io/Plugin/",
+      "Documentation": "https://caylies.github.io/Plugin/",
+      "Changelogs": "https://caylies.github.io/Plugin/changelog",
+      "Funding": "https://ko-fi.com/caylies"
+    },
+    "dependencies": [],
+    "stars": 0,
+    "tags": [
+      "framework"
+    ]
   }
 ]
