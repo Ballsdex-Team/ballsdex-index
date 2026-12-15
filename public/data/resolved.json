@@ -571,6 +571,20 @@
   },
   {
     "status": "unapproved",
+    "repo": "https://github.com/HaapsaluYT/periodic-promptmessages",
+    "branch": "main",
+    "install_url": "git+https://github.com/HaapsaluYT/periodic-promptmessages@0.0.1",
+    "name": "prompts",
+    "version": "0.0.1",
+    "description": "Add prompt messages from Discord instead of the admin panel!",
+    "license": "MIT",
+    "authors": [],
+    "urls": {},
+    "dependencies": [],
+    "stars": 0
+  },
+  {
+    "status": "unapproved",
     "repo": "https://github.com/hiboman/BallsDex-Suggestions-Pack",
     "branch": "master",
     "install_url": "git+https://github.com/hiboman/BallsDex-Suggestions-Pack@0.0.1",
